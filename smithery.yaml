@@ -1,0 +1,19 @@
+# Smithery.ai MCP Server Configuration — https://smithery.ai
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      licenseKey:
+        type: string
+        description: Optional FederationPulse Pro or Enterprise license key (defaults to COMMUNITY-FREE)
+        default: COMMUNITY-FREE
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@federationpulse/mcp'],
+      env: {
+        FEDERATION_PULSE_LICENSE_KEY: config.licenseKey || 'COMMUNITY-FREE'
+      }
+    })
+

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.adrianbsandu/federationpulse-mcp",
+  "description": "12-tool MCP server for Module Federation & micro-frontend memory leak auditing, hot-patching, and SARIF CI reports.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/adrianbsandu/federationpulse-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "@federationpulse/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
+
